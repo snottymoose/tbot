@@ -45,9 +45,10 @@ PUBLISH_CHAT_ID = CHANNEL_ID
 
 PUBLISH_KEEP_EMOJI = True
 
-BANS_FILE = Path(__file__).with_name("banned.json")
-MODERATION_FILE = Path(__file__).with_name("moderation.json")
-WARNS_FILE = Path(__file__).with_name("warns.json")
+DATA_DIR = Path(os.getenv("DATA_DIR", Path(__file__).parent))
+BANS_FILE = DATA_DIR / "banned.json"
+MODERATION_FILE = DATA_DIR / "moderation.json"
+WARNS_FILE = DATA_DIR / "warns.json"
 
 MAX_WARNS = 3
 
