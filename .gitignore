@@ -1,0 +1,7 @@
+.env
+banned.json
+moderation.json
+warns.json
+__pycache__/
+venv/
+.venv/
